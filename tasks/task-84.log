@@ -1,0 +1,5 @@
+Successfully scheduled one-shot timer.
+Expected to fire at: 2026-06-30T12:32:13+05:30
+Prompt: Check package installation task status
+
+[2026-06-30T12:31:34+05:30] Timer cancelled: agent received a message during wait.
